@@ -3,11 +3,11 @@
   "name": "valles",
   "display_name": "Valles",
   "description": "Remote control application for MMDAgent-EX",
-  "version": "1.11.1",
+  "version": "1.11.2",
   "python": "3.12",
   "package": {
-    "url": "https://github.com/lee-lab/tools-dist/releases/download/valles-v1.11.1/valles-1.11.1.zip.enc",
-    "sha256": "da484d042656d0ed92884cb8a85f48235150a2545d90ec3d394196b6d8f1c5ec",
+    "url": "https://github.com/lee-lab/tools-dist/releases/download/valles-v1.11.2/valles-1.11.2.zip.enc",
+    "sha256": "700219c349825e76bd82ae99d1ed728cd0b5cd0b44312b960690c6916e0b8078",
     "encrypted": true,
     "kdf_iterations": 200000
   },
